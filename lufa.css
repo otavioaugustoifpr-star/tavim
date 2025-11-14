@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#sla {
+    font-family: "papyrus", copperplate, fantasy;
+  }
+
+  body
+  {
+    background-image: url(https://i.pinimg.com/736x/fa/5e/19/fa5e19d27b8bfcea7b055a5501a8f61e.jpg);
+  }
+.cabeca {
+    background-color: #cfb627;
+    font-family: serif;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0.5rem;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  #brasao {
+    height: 100px;
+    width: 200px;
+    margin: 0;
+  }
+
+.nav {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .nav { 
+    .a {
+color: rgb(0, 0, 0);
+text-decoration: none;
+padding: 0.1rem;
+border-radius: 4px;
+transition: background 1s;
+    }
+}
+
+.a:hover {
+    background: #c5c5c5;
+    transition: background 0.5s;
+  }
+
+  #lufa{
+    background: #f7d721c4;
+    color: rgb(0, 0, 0);
+    padding: 2rem 1rem;
+    text-align: center;
+    margin: 2rem 0;
+    border-radius: 8px;
+    width: 60%;
+    margin: 2% auto;
+    height: 95%;
+  }
+
+  .voltar {
+    background: #f7d721;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;       
+    width: fit-content;     
+    margin: 1.5rem auto;  
+    transition: 0.3s ease;
+    font-weight: bold;
+  }
+
+.site-footer {
+  background: #080808;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #000000;
+  border-top: 1px solid #050505;
+  margin-top: auto;
+}
+
+.site-footer a {
+  color: #887e78;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.logi{
+ color: #f5f0e6;
+}
+
+@media (max-width: 480px) {
+  body {
+    background-size: cover;
+    background-attachment: scroll;
+  }
+
+  .cabeca {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  #brasao {
+    width: 60px;
+    margin-bottom: 0.5rem;
+  }
+
+  #sla {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .a {
+    width: 90%;
+    font-size: 1rem;
+    padding: 0.5rem;
+  }
+
+  #casas {
+    width: 95%;
+    padding: 1rem;
+    font-size: 0.95rem;
+    text-align: left;
+  }
+
+  #casas h2 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .voltar {
+    width: 80%;
+    font-size: 1rem;
+  }
+
+  .site-footer {
+    font-size: 0.75rem;
+    padding: 1rem;
+  }
+}
